@@ -1,9 +1,7 @@
 * [Velkommen!](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki)
-
 * [Brugervejledning](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Brugervejledning)
   * [Installation](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Installations-guide)
   * [Drift & fejl](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Driftsvejledning)
-
 * Teknisk Dokumentation
   * [Database](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Database-Artefakter)
   * [API Docs](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/API-Docs)
@@ -13,5 +11,15 @@
   * [Use case](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Use-Case-diagrammer)
   * [Deployment & Cloud](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Deployment-Cloud-diagrammer)
   * [User stories](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/User-Stories)
-
-* 
+* [Testing](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-Typer)
+  * [Test vejledning](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-vejledning)
+  * [Test coverage](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-Coverage)
+* Udvikler dokumentation
+  * [Getting started](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Get-Started)
+  * [How to contribute](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/How-to-contribute)
+  * [Stamdata](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Stamdata)
+  * [Kravsspecificering](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Kravsspecifisering)
+  * [Archimate](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Archimate)
+* [Process Dokumentation](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Udviklingsprocess)
+* [Sikkerhed](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Datasikkerhed)
+  * [CSF](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/CSF)
