@@ -1,1 +1,0 @@
-Her er dokumentation for teknisk pjat
