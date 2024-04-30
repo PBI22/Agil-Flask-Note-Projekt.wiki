@@ -1,0 +1,1 @@
+Hvordan bruger man lortet
