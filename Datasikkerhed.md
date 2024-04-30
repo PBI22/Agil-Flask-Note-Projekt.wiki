@@ -1,0 +1,1 @@
+Hvordan bliver data beskyttet
