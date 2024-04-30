@@ -1,0 +1,1 @@
+Funktionalitet fra brugerens perspektiv
