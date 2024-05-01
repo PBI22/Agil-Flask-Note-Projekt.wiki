@@ -102,7 +102,8 @@ https://docs.sonarsource.com/sonarcloud/advanced-setup/ci-based-analysis/github-
 ## Opsæt af Coverage:
 https://docs.sonarsource.com/sonarcloud/enriching/test-coverage/overview/
 
+-> Her er en video af en gut der opsætter SonarCloud med Github Actions og samtidig har Coverage med (bemærk det er den linje med coverage.xml i workflow filen)
+
 ## Referencer:
 Dokumentation: https://docs.sonarsource.com/sonarcloud/ <br>
 Clean as you code: https://docs.sonarsource.com/sonarcloud/improving/clean-as-you-code/ <br>
-Video Reference: https://www.youtube.com/watch?v=AYUaIiWZ-_w
