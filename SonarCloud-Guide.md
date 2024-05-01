@@ -97,6 +97,11 @@ Clean as you code -> https://docs.sonarsource.com/sonarcloud/improving/clean-as-
 
 
 ## SonarCloud med Github Actions
+https://docs.sonarsource.com/sonarcloud/advanced-setup/ci-based-analysis/github-actions-for-sonarcloud/
+
+## Opsæt af Coverage:
+https://docs.sonarsource.com/sonarcloud/enriching/test-coverage/overview/
+
 ## Referencer:
 Dokumentation: https://docs.sonarsource.com/sonarcloud/ <br>
 Clean as you code: https://docs.sonarsource.com/sonarcloud/improving/clean-as-you-code/ <br>
