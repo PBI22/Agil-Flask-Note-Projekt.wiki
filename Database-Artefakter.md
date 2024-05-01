@@ -32,7 +32,7 @@ erDiagram
 
   
   ACCOUNT ||--o{ NOTE : has
-  ROLE ||--o{ ACCOUNT : assigned to
+  ROLE ||--o{ ACCOUNT : assigned_to
 ```
 ## Fysisk model
 ```mermaid
