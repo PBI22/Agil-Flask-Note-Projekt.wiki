@@ -12,6 +12,7 @@
   * [Deployment & Cloud](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Deployment-Cloud-diagrammer)
   * [User stories](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/User-Stories)
 * [Testing](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-Typer)
+  * [SonarCloud Guide Intern](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/SonarCloud-Guide)
   * [Test vejledning](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-vejledning)
   * [Test coverage](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Test-Coverage)
 * Udvikler dokumentation
