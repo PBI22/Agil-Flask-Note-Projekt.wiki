@@ -31,8 +31,8 @@ erDiagram
   ROLE {}
 
   
-  ACCOUNT ||--o{ NOTE : kan_have
-  ROLE ||--o{ ACCOUNT : kan_tilhoer
+  ACCOUNT ||--o{ NOTE : has
+  ROLE ||--o{ ACCOUNT : assigned to
 ```
 ## Fysisk model
 ```mermaid
