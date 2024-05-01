@@ -62,20 +62,11 @@ De grundlæggende funktioner i SonarCloud:
 ### Severity
 "Severity" i SonarCloud angiver alvoren af de problemer, der findes i koden, hvilket hjælper udviklingsteams med at prioritere, hvilke fejl eller problemer der skal rettes først. Her er de forskellige niveauer af alvorlighed som SonarCloud anvender:
 
-#### 1. Blocker
-Problemer klassificeret som "Blocker" er dem, der potentielt kan forårsage alvorlige produktionsfejl, såsom systemnedbrud eller store sikkerhedshuller. De anses for at være kritiske og skal adresseres øjeblikkeligt.
-
-#### 2. Critical
-"Critical" problemer kan også føre til alvorlige konsekvenser, men de er normalt ikke så ødelæggende som blocker-problemer. De kunne inkludere alvorlige performance issues eller sikkerhedsrisici, der kunne underminere systemets stabilitet.
-
-#### 3. Major
-"Major" problemer angiver fejl, der påvirker programmet på måder, der er mærkbare for brugerne, men som ikke nødvendigvis forhindrer den generelle funktion. Disse kan omfatte problemer med funktionalitet, som er nødvendige, men ikke kritiske.
-
-#### 4. Minor
-"Minor" problemer er generelt mindre fejl eller "code smells", der ikke direkte påvirker programmets funktionalitet eller brugeroplevelse, men som kan komplicere vedligeholdelse eller fremtidige udvidelser af koden.
-
-#### 5. Info
-"Info" er for problemer, der ikke nødvendigvis er fejl, men mere som anbefalinger eller bemærkninger til forbedringer i kodekvaliteten. Disse problemer betragtes som mindst kritiske og er ofte anvendt til at guide bedre kodestandarder eller praksis.
+- **Blocker**: Kritiske fejl, der kan forårsage systemnedbrud eller store sikkerhedshuller.
+- **Critical**: Alvorlige problemer, såsom betydelige ydeevne- eller sikkerhedsrisici.
+- **Major**: Fejl, der påvirker funktionaliteten mærkbart, men ikke forhindrer grundlæggende drift.
+- **Minor**: Mindre fejl eller kodeproblemer, der påvirker kodekvaliteten eller fremtidig vedligeholdelse.
+- **Info**: Anbefalinger til forbedring af kodekvalitet eller kodestandarder, ikke direkte fejl.
 
 ### Complexity
 "Complexity" refererer til, hvor kompliceret koden er. Kompleksitet kan opdeles i to typer:
