@@ -98,6 +98,6 @@ Clean as you code -> https://docs.sonarsource.com/sonarcloud/improving/clean-as-
 
 ## SonarCloud med Github Actions
 ## Referencer:
-Dokumentation: https://docs.sonarsource.com/sonarcloud/
-Clean as you code: https://docs.sonarsource.com/sonarcloud/improving/clean-as-you-code/ 
+Dokumentation: https://docs.sonarsource.com/sonarcloud/ <br>
+Clean as you code: https://docs.sonarsource.com/sonarcloud/improving/clean-as-you-code/ <br>
 Video Reference: https://www.youtube.com/watch?v=AYUaIiWZ-_w
