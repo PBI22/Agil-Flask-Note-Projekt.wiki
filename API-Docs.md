@@ -35,6 +35,7 @@ Dele som bare viser data kan vises af alle, men mere sarbare dele er begrænset.
 Når man har en konto på note appen, så kan man ved hjælp af API’en logge ind. Dette kan gøres ved enten swagger, eller manuelt lave cURL requests med de rigtige parametre.
 
 Der vil til login forventes et input af brugernavn og password. Hermed vil der returneres et JWT-token som brugeren så kan gemme. Denne token er en lang unik identificerbar streng som sikrer at den der sender API kald, har adgang. 
+
 Eksempel på JWT-token
 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/3556ad6a-90e6-46ce-a245-cf98a1d5b47b)
