@@ -1,4 +1,4 @@
-# Guide til Brug af Github Projects / Kanban Board under Projektet
+# Brug af Github Projects / Kanban Board under Projektet
 
 ## Formål
 
