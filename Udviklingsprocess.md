@@ -23,6 +23,7 @@ Retrospektiv (Slutningen på sprintet)
 # SCRUM
 
 ## Vores agile rammeværktøj i udviklingsprocessen
+Igennem hele processen havde vi skiftende scrum masters. Alle skulle have lov til at ligge dagsordenen
 - Scrum blev integreret i vores ugentlige rutine 
   - **Mandag morgen**: Sprint planning
     - På disse møder definerede vi opgaverne for den kommende sprint, hvilket sikrede fælles forståelse og retning i teamet.
