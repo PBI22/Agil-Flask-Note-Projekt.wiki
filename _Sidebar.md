@@ -22,5 +22,6 @@
   * [Kravsspecificering](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Kravsspecifisering)
   * [Archimate](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Archimate)
 * [Process Dokumentation](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Udviklingsprocess)
+  * [Github Projects/Kanban Guide](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Github-Projects--Kanban--Guide)
 * [Sikkerhed](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Datasikkerhed)
   * [CSF](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/CSF)
