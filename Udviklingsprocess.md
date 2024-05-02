@@ -78,7 +78,7 @@ Kanban board:
 - Brugen af **GitHubs visual taskboard** (hvilket vi kalder et Kanban board) gav os en tydelig visuel repræsentation af vores fremskridt.
 
 Testing:
-- Github's integration med automatiserede tests og workflows har gjort det muligt for os at automatisere vores testprocesser og sikre kvaliteten af vores kode. 
+- Github's integration med **automatiserede tests** og **workflows** har gjort det muligt for os at automatisere vores testprocesser og sikre kvaliteten af vores kode. 
 - Vi opsatte workflows, der blev udløst ved pull requests eller commits til main branchen, hvilket automatisk udførte vores testsuite. 
 - Dette gjorde det muligt for os at opdage og rette fejl tidligt i udviklingsprocessen og sikre, at vores kode var stabil og pålidelig.
 
