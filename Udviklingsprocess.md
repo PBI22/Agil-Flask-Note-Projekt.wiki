@@ -65,7 +65,7 @@ Code reviews fremmer en kultur for kontinuerlig forbedring og læring. Det er en
 
 Vi har taget Github i brug som et værktøj i vores udviklingsproces, og det har været centrum i vores arbejde med udvikling af systemet, kanban board, testing og dokumentation. Her er, hvordan vi har anvendt Github til disse formål og hvorfor det har været så værdifuldt:
 
-### GitHub til Udvikling:
+### Udvikling:
 - Githubs **branch-funktion** har tilladt os at arbejde parallelt på forskellige funktioner eller opgaver uden at påvirke hinandens arbejde. Ved at oprette separate branches kunne vi udvikle og teste nye funktioner isoleret fra hovedkoden. 
 - Når arbejdet var færdigt, blev der oprettet **pull requests**, som tillod andre teammedlemmer at gennemgå koden, stille spørgsmål og give feedback, før den blev integreret i main branchen.
 - Der har været **restriktion på main branchen**, sådan at man skulle have sin pull reuqest godkendt af mindst 2 andre fra teamet, før der måtte blive merged til main
