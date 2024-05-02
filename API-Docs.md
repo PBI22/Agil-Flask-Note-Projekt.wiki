@@ -47,6 +47,7 @@ Efter man har fået en JWT-token, så kan man bruge den til de dele af API’en 
 
 Swaggerformatting og yml, jsonify, queries og overordnede hvordan det virker
 API’en følger et blueprint i view.py med app biblioteket.
+
 app.register_blueprint(api, url_prefix='/api')
 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/c7b2f4c3-4e5f-4d8e-a182-94dc89cc95a8)
