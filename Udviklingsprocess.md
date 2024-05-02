@@ -27,6 +27,7 @@ I vores udviklingsproces har vi vedtaget Scrum som vores agile rammeværktøj.
 En af de første ting, vi etablerede, var en samarbejdsaftale, der klart definerede vores mål, forventninger og planer inden for teamet. Dette skabte et solidt fundament for kommunikation og samarbejde, hvilket var afgørende for vores succes.
 
 Til styring af vores opgaver og arbejdsflow benyttede vi os af et Kanban board. Dette board gjorde det muligt for os at visualisere vores arbejde, prioritere opgaver og holde styr på vores fremskridt i realtid. Opgaverne blev opdelt i arbejdspakker, hvilket gjorde dem mere håndterbare og overskuelige.
+![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/4218053/252526f8-4a70-4b91-a70d-bc313d3b419e)
 
 Scrum blev integreret i vores ugentlige arbejdsrutine. Hver mandag holdt vi et sprint planning møde, hvor vi definerede de opgaver, der skulle udføres i den kommende sprint. Dette møde var afgørende for at sikre, at alle i teamet var på samme side og havde en klar forståelse af, hvad der skulle opnås.
 
