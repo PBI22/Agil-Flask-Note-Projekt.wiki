@@ -36,6 +36,17 @@ For at sikre løbende kommunikation og synlighed af vores fremskridt holdt vi da
 I slutningen af hver sprint mødtes vi igen fredag til et sprint review og en retrospektiv. Dette gav os mulighed for at evaluere vores arbejde, fejre vores succeser og identificere områder, hvor vi kunne forbedre os i fremtiden.
 
 # Code reviews
+På slutningen af hver arbejdsdag indgår code reviews som en essentiel del af vores rutine.
+
+Når dagen nærmer sig sin afslutning, samles teamet for at gennemgå de udførte opgaver, der er blevet udviklet på i løbet af dagen. Denne gennemgang er ikke blot en formel kontrol, men snarere en mulighed for at resten af teamet kan lære noget og vide mere om systemets opbygning.
+
+Processen begynder med at scrum master udspørger om der er nogen der har noget relevant at vise. Det bliver vist på en form for screen-share, enten på Discord eller via Airtame. Personen der viser sin kode eller sin udførte opgave, sørger for at gå processen igennem og sørger dertil også for at teamet lære noget omkring kodebasen. Samtidig gives der også positiv feedback for at anerkende veludført arbejde og gode praksisser.
+
+Under code review-sessionen opfordres alle teammedlemmer til aktivt at deltage og bidrage med deres perspektiver og indsigter. Dette skaber en dynamisk og kollaborativ atmosfære, hvor alle har mulighed for at lære af hinanden og forbedre deres færdigheder.
+
+Vores tilgang til code reviews er ikke kun begrænset til at finde og rette fejl. Det handler også om at fremme en kultur for kontinuerlig forbedring og læring.
+
+På denne måde er code reviews ikke blot en sidste kontrol før kode integreres i main. Det er en integreret del af vores udviklingsproces, der fremmer kvalitet, samarbejde og læring på tværs af teamet.
 
 # Brug af GitHub
 
