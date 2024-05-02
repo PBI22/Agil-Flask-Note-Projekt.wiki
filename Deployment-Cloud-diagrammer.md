@@ -1,4 +1,5 @@
 # Overordnet
+```mermaid
 %%{init: {'theme': 'default'}}%%
 
 graph TD;
@@ -16,5 +17,5 @@ graph TD;
     ciCdPipeline -- Deploys to --> azureDatabase
     webClient -- Accesses --> azureAppService
     azureAppService --Accesses--> azureDatabase
-
+```
 # Deployment diagram
