@@ -4,6 +4,7 @@
 
 Denne side beskriver, hvordan vores team anvender GitHub Projects' Kanban board til at styre og administrere arbejdsopgaver i projektet. Det er vigtigt, at alle teammedlemmer følger disse retningslinjer for at sikre en effektiv og konsistent arbejdsflow.
 
+
 ## Generelle Regler
 
 - **Aktive arbejdstimer:** Timeren anvendes kun til at måle aktive arbejdstimer. Pauser, rygepauser, og telefonopkald skal ikke inkluderes.
@@ -41,3 +42,26 @@ Denne side beskriver, hvordan vores team anvender GitHub Projects' Kanban board 
 1. **Tilbage til In Progress:** Flyt opgaven tilbage til "In Progress".
 2. **Genstart af timer:** Start tidtagningen igen.
 3. **Ny person på opgaven:** Hvis en ny person tager opgaven, skal denne person navngives og have sin egen tidtager.
+
+# Billeder
+
+<div align="center">
+
+## Skabelonen:
+
+
+
+![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/48279765/5efa5cfa-1dd5-4005-bf3f-af55af8cc008)
+
+
+## Opgave Overview:
+
+![Screenshot 2024-05-02 080211](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/48279765/d8af40bc-6d57-4459-a207-747f1de1d04c)
+
+- **Rød: ** Beskrivelse og vores Underopgaver, baseret på vores skabelon
+- **Grøn: ** Expected og Time spent, som vi indskriver før og efter opgaven
+- **Gul: ** Her indsættes navnet på den person der har Pair Approved, din opgaven, inden du starter
+- **Blå: ** Her kan du oprette en Branch, der helt automatisk er linked til dette issue(opgave) og derved automatisk trackes   
+
+
+</div>
