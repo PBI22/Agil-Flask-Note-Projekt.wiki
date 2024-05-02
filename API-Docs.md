@@ -36,6 +36,7 @@ Når man har en konto på note appen, så kan man ved hjælp af API’en logge i
 
 Der vil til login forventes et input af brugernavn og password. Hermed vil der returneres et JWT-token som brugeren så kan gemme. Denne token er en lang unik identificerbar streng som sikrer at den der sender API kald, har adgang. 
 Eksempel på JWT-token
+
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/3556ad6a-90e6-46ce-a245-cf98a1d5b47b)
 
 Det er vigtigt at huske at tokens udløber efter 2 timer, hvor nyt login kræves. Konto id gemmes sammen med JWT-token, hvilket betyder, at man eksempelvis kan lave en ny note og så vil den automatisk vide hvem der har lavet noten og hermed indsætte det i databasen uden at kræve et aktuelt konto id som input.
