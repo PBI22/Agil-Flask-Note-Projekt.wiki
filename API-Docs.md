@@ -1,8 +1,8 @@
-- Dokumentation for API
+## Dokumentation for API
 
 Dokumentation af API giver et overblik af de forskellige muligheder for brug og vedligeholdelse af API’en. Der er dokumentation af endpoints, jwt og guide til oprettelse af forbindelse til API’en. API’en bliver desuden fremvist med Swagger, hvis opsætning også er dokumenteret.
 
-- Biblioteker brugt
+### Biblioteker brugt
 
 - flask_jwt_extended
   - JWTManager
@@ -17,18 +17,18 @@ Dokumentation af API giver et overblik af de forskellige muligheder for brug og 
 - flask
   - jsonify
 
-- Autentikation
+### Autentikation
 
 For at skabe sikkerhed bruges der en form af autentifikation i form af JWT. Dette gøres ved hjælp af flask_jwt_extended biblioteket. Hermed vil hver endpoint bruge @jwt_required, hvilket betyder at der skal indsendes et valid JWT-token. Der er blevet lavet en tilpasset version af @jwt_required som vises i swagger dokumentationen.
 
-- Swagger
+### Swagger
 For at bruge Swagger, så bruges der flasgger biblioteket. Hermed vil man kunne bruge en visuel UI til at teste API’en. For at opsætte Swagger, så bruges der swag_from fra flasgger. 
 @swag_from('static/swaggerformatting/login.yml')
 Der vil hermed skulle opsættes en sti som tager en yml fil, som indeholder opbygningen af endpointet. Dette gør så swagger ved hvordan den skal sende en korrekt cURL request til serveren.
 En sidste ting ift. Hvordan Swagger er opsat, er at der bruges en tilpasset version af @jwt_required. En funktion som hedder @jwt_or_swagger_required(f), bliver brugt. Denne funktion tjekker om url indeholder ’swagger’, eller om request indeholder en gyldig JWT-token. 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/8a2ad690-f97c-464d-ab1c-701de4289f01)
 
-- JWT og login
+### JWT og login
 
 Ved brug af API’en så er der en vigtig ting at vide før man bruger den. Dele af API’en er begrænset til kun oprettede brugere for at skabe sikkerhed. 
 Dele som bare viser data kan vises af alle, men mere sarbare dele er begrænset. Dette vil betyde at det ikke er alle der kan røre ved andres noter og skaber tryghed af ens indhold på siden.  
@@ -41,7 +41,7 @@ Eksempel på JWT-token
 Det er vigtigt at huske at tokens udløber efter 2 timer, hvor nyt login kræves. Konto id gemmes sammen med JWT-token, hvilket betyder, at man eksempelvis kan lave en ny note og så vil den automatisk vide hvem der har lavet noten og hermed indsætte det i databasen uden at kræve et aktuelt konto id som input.
 Efter man har fået en JWT-token, så kan man bruge den til de dele af API’en som kræver autentikation. Autentikation kræver hermed en gyldig JWT-token som så vil godkende den indkommende request. Dette svarer bare til en ekstra parameter, hvilken bare kommer oveni det man normalt vil indsætte i sin request. 
 
-- Struktur af endpoint
+### Struktur af endpoint
 
 Swaggerformatting og yml, jsonify, queries og overordnede hvordan det virker
 API’en følger et blueprint i view.py med app biblioteket.
@@ -51,7 +51,7 @@ app.register_blueprint(api, url_prefix='/api')
 
 Hver endpoint bliver opbygget ved hjælp af en route. Eksempelvis /notes, hvilket har metoden GET, hvilket hentyder til om vi henter, tilføjer, redigere eller sletter data. Der bruges hermed @swag_from(), hvilket tager endpoint strukturen fra en yml fil og fremviser det i swagger. Hermed har vi selve logikken med funktionen display_notes(), hvilket laver et query til databasen og bruger herefter jsonify til at fremvise det i JSON format.
 
-- Endpoints i applikationen
+### Endpoints i applikationen
 
 | Endpoint       | Method | Parameter         | Description                                           | Table Column Data                               | Authorization Required |
 |----------------|--------|-------------------|-------------------------------------------------------|--------------------------------------------------|------------------------|
