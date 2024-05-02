@@ -26,6 +26,7 @@ For at bruge Swagger, så bruges der flasgger biblioteket. Hermed vil man kunne 
 @swag_from('static/swaggerformatting/login.yml')
 Der vil hermed skulle opsættes en sti som tager en yml fil, som indeholder opbygningen af endpointet. Dette gør så swagger ved hvordan den skal sende en korrekt cURL request til serveren.
 En sidste ting ift. Hvordan Swagger er opsat, er at der bruges en tilpasset version af @jwt_required. En funktion som hedder @jwt_or_swagger_required(f), bliver brugt. Denne funktion tjekker om url indeholder ’swagger’, eller om request indeholder en gyldig JWT-token. 
+
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/8a2ad690-f97c-464d-ab1c-701de4289f01)
 
 ### JWT og login
