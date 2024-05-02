@@ -21,21 +21,28 @@ Retrospektiv (Slutningen på sprintet)
 - Hvad skal laves næste sprint?
 
 # SCRUM
-### Udviklingsproces
 
-- Vi har vedtaget Scrum som vores agile rammeværktøj i udviklingsprocessen.
-- En samarbejdsaftale blev etableret tidligt, tydeligt definerende mål, forventninger og planer i teamet.
-- Dette skabte et solidt fundament for kommunikation og samarbejde, hvilket var afgørende for vores succes.
+## Vores agile rammeværktøj i udviklingsprocessen
+- Scrum blev integreret i vores ugentlige rutine 
+  - **Mandag morgen**: Sprint planning
+    - På disse møder definerede vi opgaverne for den kommende sprint, hvilket sikrede fælles forståelse og retning i teamet.
+  - **Daglig**: Daily stand-up
+    - Disse møder gav mulighed for at identificere og løse eventuelle forhindringer eller flaskehalse i arbejdsprocessen.
+  - **Fredag eftermiddag**: Review og retrospektiv
+    - Dette gav os mulighed for at evaluere arbejdet, fejre succeser og identificere områder til forbedring i fremtiden.
+
+- Samarbejdsaftale 
+  - Tydeligt definerende mål 
+  - Forventnings afstemning 
+  - Arbejdsprocesser
+Dette skabte et solidt fundament for kommunikation og samarbejde, hvilket var afgørende for vores succes.
+
+#### Kanban board
 - Til styring af opgaver og arbejdsflow benyttede vi et Kanban board.
 - Kanban boardet tillod os at visualisere arbejdet, prioritere opgaver og holde styr på fremskridt i realtid.
 - Opgaverne blev opdelt i arbejdspakker for at gøre dem mere håndterbare og overskuelige.
 ![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/4218053/252526f8-4a70-4b91-a70d-bc313d3b419e)
-- Scrum blev integreret i vores ugentlige rutine med sprint planning møder hver mandag.
-- På disse møder definerede vi opgaverne for den kommende sprint, hvilket sikrede fælles forståelse og retning i teamet.
-- Daglige stand-up møder blev holdt for at sikre løbende kommunikation og synlighed af fremskridt.
-- Disse møder gav mulighed for at identificere og løse eventuelle forhindringer eller flaskehalse i arbejdsprocessen.
-- I slutningen af hver sprint mødtes vi til et sprint review og en retrospektiv på fredage.
-- Dette gav os mulighed for at evaluere arbejdet, fejre succeser og identificere områder til forbedring i fremtiden.
+
 
 ## Code reviews
 - Teamet samles mod slutningen af dagen 
