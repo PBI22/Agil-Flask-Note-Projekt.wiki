@@ -58,10 +58,9 @@ Denne side beskriver, hvordan vores team anvender GitHub Projects' Kanban board 
 
 ![Screenshot 2024-05-02 080211](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/48279765/d8af40bc-6d57-4459-a207-747f1de1d04c)
 
-- **Rød: ** Beskrivelse og vores Underopgaver, baseret på vores skabelon
-- **Grøn: ** Expected og Time spent, som vi indskriver før og efter opgaven
-- **Gul: ** Her indsættes navnet på den person der har Pair Approved, din opgaven, inden du starter
-- **Blå: ** Her kan du oprette en Branch, der helt automatisk er linked til dette issue(opgave) og derved automatisk trackes   
-
-
 </div>
+
+- **Rød:** Beskrivelse og vores Underopgaver, baseret på vores skabelon
+- **Grøn:** Expected og Time spent, som vi indskriver før og efter opgaven
+- **Gul:** Her indsættes navnet på den person der har Pair Approved, din opgaven, inden du starter
+- **Blå:** Her kan du oprette en Branch, der helt automatisk er linked til dette issue(opgave) og derved automatisk trackes   
