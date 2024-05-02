@@ -9,10 +9,10 @@ graph TD;
     end
 
     gitRepo([Git Repository])
-    ciCdPipeline([CD Pipeline])
+    ciCdPipeline([CI/CD Pipeline])
     webClient([Client])
 
-    gitRepo -- Actions(ci) --> ciCdPipeline
+    gitRepo -- Provides code --> ciCdPipeline
     ciCdPipeline -- Deploys to --> azureAppService
     ciCdPipeline -- Deploys to --> azureDatabase
     webClient -- Accesses --> azureAppService
