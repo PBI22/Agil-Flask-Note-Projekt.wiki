@@ -38,7 +38,7 @@ I slutningen af hver sprint mødtes vi igen fredag til et sprint review og en re
 # Code reviews
 På slutningen af hver arbejdsdag indgår code reviews som en essentiel del af vores rutine.
 
-Når dagen nærmer sig sin afslutning, samles teamet for at gennemgå de udførte opgaver, der er blevet udviklet på i løbet af dagen. Denne gennemgang er ikke blot en formel kontrol, men snarere en mulighed for at resten af teamet kan lære noget og vide mere om systemets opbygning.
+Når dagen nærmer sig sin afslutning, samles teamet for at gennemgå de udførte opgaver, der er blevet udviklet på i løbet af dagen. Denne gennemgang er ikke blot en formel kontrol, men snarere en mulighed for at resten af teamet kan lære noget og vide mere om systemets opbygning. Da vi har så mange forskellige opgaver, er det umuligt for os at være en del af alle opgaverne. Derfor er code reviews en vigtig del af læringsprocessen, da vi får set og hørt omkring samtlige elementer af koden, som vi ikke nødvendigvis har haft fingrene i.
 
 Processen begynder med at scrum master udspørger om der er nogen der har noget relevant at vise. Det bliver vist på en form for screen-share, enten på Discord eller via Airtame. Personen der viser sin kode eller sin udførte opgave, sørger for at gå processen igennem og sørger dertil også for at teamet lære noget omkring kodebasen. Samtidig gives der også positiv feedback for at anerkende veludført arbejde og gode praksisser.
 
