@@ -19,7 +19,8 @@ graph TD;
     azureAppService --Accesses--> azureDatabase
 ```
 # Deployment diagram
-![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/79c74249-6943-4fac-84da-779adefbae17)
+![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/67c213f6-11dd-401b-a70e-8a2937bc223c)
+
 
 
 
