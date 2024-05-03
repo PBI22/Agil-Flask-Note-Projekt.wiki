@@ -29,4 +29,5 @@ En rolle har:
 
 ---
 For mere information om hvordan vi anvender vores stamdata, lær om vores [forretningsprocesser](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Archimate)
+
 For mere information om hvordan vi sikrer vores data, læs vores afsnit om [datasikkerhed](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Datasikkerhed)
