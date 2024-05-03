@@ -1,6 +1,6 @@
 # db
 ## ER med attributer
-Dette er vores generelle diagram over vore
+Dette er vores generelle diagram over vores database sammenhæng, hvorved der bliver vist hvilke data der skal samles for hver entitet. Dette er baseret ud fra vores [stamdata](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Stamdata)
 ```mermaid
 mindmap
   [Account]
@@ -23,7 +23,8 @@ mindmap
     ((imagelink))
     ((author))
 ```
-## ER med forholdene
+## ER diagram med relationer
+Her vises vores entiteter og hvilke relationer de har til hinanden. Udviklingen af dette har ikke stor betydning, da database strukturen er meget lille. Men det er blevet udviklet i følge god praksis, da illustrering af database struktur for større systemer godt kan blive uoverskueligt, såfremt der er for mange informationer. Heraf blot hvilke entiteter vi har og hvilke relationer der er.
 ```mermaid
 erDiagram
   ACCOUNT {
@@ -35,7 +36,8 @@ erDiagram
   ACCOUNT ||--o{ NOTE : has
   ROLE ||--o{ ACCOUNT : assigned_to
 ```
-## Fysisk model
+## Fysisk model over database struktur
+Til sidst har vi vores fysiske database struktur. Denne visualisering vise hvilke data vi har, hvilke relationer de har til hinanden, samt hvordan de er lagret med datatyper og eventuelle egenskaber. 
 ```mermaid
 erDiagram
     ACCOUNT ||--o{ NOTE : creates
