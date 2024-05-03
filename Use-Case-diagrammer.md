@@ -1,4 +1,4 @@
-Funktionalitet fra brugerens perspektiv.
+# Use case diagram over den funktionalitet brugeren kunne opleve. Den lilla gut er brugeren, og har nogle muligheder for interaktion med systemet, hvilket kan læses af diagrammet.
 ```mermaid
 flowchart LR
     subgraph 'Det er forudsat at man er logget ind.'
