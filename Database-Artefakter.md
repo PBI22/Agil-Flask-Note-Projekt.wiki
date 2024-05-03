@@ -10,11 +10,11 @@ mindmap
     ((email))
     ((rolename))
     
-  [Role]
+   [Role]
     ((roleID))
     ((rolename))
     
-  [Note]
+   [Note]
     ((noteID))
     ((title))
     ((text))
