@@ -1,4 +1,5 @@
 # Overordnet
+Dette er vores overordnede cloud diagram, der viser hvordan vores kode på GitHub, bliver deployed som en webservice på Azure, sådan at vores brugere kan tilgå den.
 ```mermaid
 %%{init: {'theme': 'default'}}%%
 
