@@ -1,1 +1,5 @@
-Analyse artefakter
+Dette projekt blev udviklet som en del af et skoleprojekt, hvor vores underviser fungerede som vores Product Owner. Product Owner'en spillede en afgørende rolle i at definere projektets mål og krav samt i at tilvejebringe retning og feedback til udviklingsteamet. Underviseren præsenterede os for en liste af punkter, der kunne implementeres i projektet, og vi samarbejdede tæt med dem for at forstå og prioritere disse krav.
+
+En unik faktor ved vores kravspecifikation var, at vi som udviklingsteam også udgjorde en del af målgruppen af brugere. Dette tillod os at bidrage med vores egne indsigter og perspektiver til kravspecifikationen. Vi var i stand til at definere og forfine kravene baseret på vores egen forståelse af, hvad der ville være mest værdifuldt og brugbart for både os som udviklere og for vores fremtidige brugere.
+
+Denne kombination af input fra vores underviser som Product Owner og vores egne erfaringer som udviklingsteam har resulteret i en omfattende og velafbalanceret kravspecifikation, der adresserer både de tekniske og brugermæssige behov i projektet. Ved at involvere alle relevante interessenter i udviklingsprocessen har vi sikret, at vores kravspecifikation afspejler de faktiske behov og mål for projektet.
