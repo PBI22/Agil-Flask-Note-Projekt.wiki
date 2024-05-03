@@ -10,18 +10,18 @@ mindmap
     ((email))
     ((rolename))
     
-   [Role]
-     ((roleID))
-     ((rolename))
+  [Role]
+    ((roleID))
+    ((rolename))
     
-   [Note]
-       ((noteID))
-       ((title))
-       ((text))
-       ((created))
-       ((lastedited))
-       ((imagelink))
-       ((author))
+  [Note]
+    ((noteID))
+    ((title))
+    ((text))
+    ((created))
+    ((lastedited))
+    ((imagelink))
+    ((author))
 ```
 ## ER med forholdene
 ```mermaid
