@@ -26,3 +26,7 @@ Hver konto har:
 Roller definerer brugernes rettigheder og adgangsniveauer i vores system. 
 En rolle har:
 - en rollebeskrivelse (`rolename`), der angiver brugerens funktion i applikationen.
+
+---
+For mere information om hvordan vi anvender vores stamdata, lær om vores [forretningsprocesser](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Archimate)
+For mere information om hvordan vi sikrer vores data, læs vores afsnit om [datasikkerhed](https://github.com/PBI22/Agil-Flask-Note-Projekt/wiki/Datasikkerhed)
