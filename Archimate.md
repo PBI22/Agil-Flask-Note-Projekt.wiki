@@ -4,7 +4,7 @@ Vores Archimate diagram skal tænkes som en pyramide hvor jeg længere ned i dia
 
 
 # Archimate diagram over vores web applikation
-![Default View](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/82d8b3a1-5946-4ae5-af3a-d553b88c8efe)
+![Default View](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/68244679-fe3b-405c-a5fe-c179c30aef81)
 Som det fremgår af vores diagram ses det at vi har en forretningsprocess der lyder således:
 - Brugeren kan logge ind --> oprette en note --> redigere i noten
   - Dette kan også forståes som at efter brugeren logger ind, har de mulighed for at lave CRUD operationer på noten
