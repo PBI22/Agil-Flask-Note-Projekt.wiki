@@ -38,5 +38,6 @@ Som en del af vores applikationslag, har vi givet adgang til en API, som tilbyde
 *Lige som med brugerens muligheder, er det kun tilladt at slette og redigere egne noter.
 
 # Illustration af vis noter og oprette note funcktioner via bpm.
-![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/5c331dba-8d75-4ab0-81f2-42208438b903)
+![image](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/28806312/8f264c58-642b-48a3-ab97-44bbcf0b862c)
+
 
