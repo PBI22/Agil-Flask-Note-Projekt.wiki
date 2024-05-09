@@ -49,12 +49,12 @@ Til sidst er der også mulighed for at logge ind med GitHub. Dette gøres med OA
 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/8f348118-67ed-4225-9cee-186bdbf3128b)
 
-Oprettelse af noter
+** Oprettelse af noter
 Efter man har en konto, så kan man oprette en note øverst til venstre. Hermed kan man skrive en titel og tekst. Der er her mulighed for markdown, hvilket kan gøre at man kan style med eksempelvis fed, kursiv, understregning, headers, lister m.m. Der kan søges for markdown dokumentation for at få en dybere forståelse for det. Der kan desuden bruges mermaid, hvilket er en måde man kan lave modeller og diagrammer ud fra tekst.
 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/3768594f-79f0-4b81-bce5-84cfc92cb844)
 
-Se, rediger og slet noter
+** Se, rediger og slet noter
 På forsiden, så kan man se en liste af noter, hvor man kan se, redigere eller slette den. Ved at klikke på en note, så vil man åbne op for den og se dens indhold. Rediger og slet kan gøres ved ikonerne til højre med skruenøglen og skrældespanden.
 
 ![billede](https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/91844700/a731f022-ce7c-4ce9-b636-f8ee1e6bd466)
