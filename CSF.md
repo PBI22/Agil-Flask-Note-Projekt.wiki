@@ -1,4 +1,4 @@
-<img src="https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/83435086/4732f4e9-31ca-4d0e-b448-c22a2d62fe5a" width=90% height=90%>
+<img src="https://github.com/PBI22/Agil-Flask-Note-Projekt/assets/83435086/4732f4e9-31ca-4d0e-b448-c22a2d62fe5a">
 
 ## Govern
 
@@ -15,9 +15,12 @@
 ## Identify
 
 ### Sikkerhedsrisikoer
-| Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
-| -------- | -------- |
-| Studerende  | Studerende  | 
+| Software/hardware/system/tjeneste | Bruges til | Ejes/administreres af | Sensitiv data | MFA (y/n) | Forretningsrisiko ved adgangstab |
+| -------- | -------- | -------- | -------- | -------- | -------- |
+| Flask Note App  | Overordnet produkt  |  PBI22  |   |  n  | konkurs  |
+| SQL Database  | Data opbevarelse  |  DB Admin  |  Persondata  |  n  |  Gidseltagning af data  |
+| Azure Web App | Udrulning  |  Steffan  |  Sikkerhedsnøgler  |  y  |  konkurs  |
+| GitHub | Softwareopdatering  |  PBI22  |  |  y  |  konkurs  |
 
 ## Protect
 
