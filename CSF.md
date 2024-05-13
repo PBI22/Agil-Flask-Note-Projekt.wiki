@@ -5,12 +5,16 @@
 ### Organisationskontekst
 | Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
 | -------- | -------- |
-| Studerende  | Studerende  | 
+| Centraliseret websted for at udveksle noter relateret til IT-Arkitektur  | Russiske hackere  | 
 
 ### Cybersikkerhedskrav
-| lol | Sikkerhedsrisiko der kan forhindre målet |
+| Fysiske sikkerhedskrav | Tekniske sikkerhedskrav |
 | -------- | -------- |
-| Studerende  | Studerende  | 
+| Sikkerhedsgodkendelse  | Overvågning  | 
+| Hardware forbliver på arbejdspladsen  | Adgangskontrol  | 
+| Lyca mobil nr.  | Kryptering  | 
+| Møder op i Alm. tøj  | Token  | 
+| Snitches get stitches  | Backup db  | 
 
 ## Identify
 
@@ -25,28 +29,37 @@
 ## Protect
 
 ### Beskyttelsesforanstaltninger
-| Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
+| Adgangskontrol | Datasikkerhed |
 | -------- | -------- |
-| Studerende  | Studerende  | 
+| Roller  | Kryptering  | 
+|  | HTTPS  | 
+|  | Konfigurationsnøgler  | 
 
 ## Detect
 
 ### Overvågning
-| Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
+| Logging/Monitoring | Intrusion Detection |
 | -------- | -------- |
-| Studerende  | Studerende  | 
+| Azure Web App Monitoring  | Azure Web App Monitoring  | 
+| SonarCloud  |  | 
 
 ## Respond
 
-### Tag handling
-| Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
-| -------- | -------- |
-| Studerende  | Studerende  | 
+### Kommunikation
+| Stilling | Kontakt | Tlf nr. | E-mail |
+| -------- | -------- | -------- | -------- |
+| Forretningsleder | Adem Askazigda | +45 88 88 88 88  | askazigda@adem.dk  | 
+| Teknisk support | Kim Larsen | +45 12 34 43 21  | kimlarsen@pbi.dk  | 
+
+### Handling
+| Problemanalyse | Indeslutning | Afbødning |
+| -------- | -------- | -------- |
+| SonarCloud | GitHub Branches | GitHub Branches Rollback  |
 
 ## Recover
 
 ### Backup plan
-| Forretningsmission | Sikkerhedsrisiko der kan forhindre målet |
-| -------- | -------- |
-| Studerende  | Studerende  | 
+| Service -restaurering | Data -restaurering | Testning |
+| -------- | -------- | -------- |
+| GitHub Branches  | Backup Database  |  SonarCloud  | 
 
