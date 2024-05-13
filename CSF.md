@@ -62,4 +62,5 @@
 | Service -restaurering | Data -restaurering | Testning |
 | -------- | -------- | -------- |
 | GitHub Branches  | Backup Database  |  SonarCloud  | 
+| Azure Web App  |   |  Unit Testing  | 
 
