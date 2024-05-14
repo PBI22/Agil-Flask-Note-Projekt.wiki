@@ -22,7 +22,7 @@ mindmap
     ((lastedited))
     ((imagelink))
     ((author))
-[Quiz]
+   [Quiz]
     ((QuizId))
     ((Name))
     ((AccountId))
