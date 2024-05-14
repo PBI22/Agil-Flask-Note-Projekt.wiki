@@ -22,6 +22,10 @@ mindmap
     ((lastedited))
     ((imagelink))
     ((author))
+[Quiz]
+    ((QuizId))
+    ((Name))
+    ((AccountId))
 ```
 ## ER diagram med relationer
 Her vises vores entiteter og hvilke relationer de har til hinanden. Udviklingen af dette har ikke stor betydning, da database strukturen er meget lille. Men det er blevet udviklet i følge god praksis, da illustrering af database struktur for større systemer godt kan blive uoverskueligt, såfremt der er for mange informationer. Heraf blot hvilke entiteter vi har og hvilke relationer der er.
