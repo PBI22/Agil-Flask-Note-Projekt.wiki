@@ -22,7 +22,7 @@
 | Software/hardware/system/tjeneste | Bruges til | Ejes/administreres af | Sensitiv data | MFA (y/n) | Forretningsrisiko ved adgangstab |
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | Flask Note App  | Overordnet produkt  |  PBI22  |   |  n  | konkurs  |
-| SQL Database  | Data opbevarelse  |  DB Admin  |  Persondata  |  n  |  Gidseltagning af data  |
+| SQL Database  | Data opbevarelse  |  DB Admin  |  Navn, mail, adgangskode  |  n  |  Gidseltagning af data via phishing  |
 | Azure Web App | Udrulning  |  Steffan  |  Sikkerhedsnøgler  |  y  |  konkurs  |
 | GitHub | Softwareopdatering  |  PBI22  |  |  y  |  konkurs  |
 
